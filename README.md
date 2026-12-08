@@ -1,2 +1,4 @@
 # Chris2pher
-It's the website for the gamer and streamer Chris2pher.
+Just gaming, good vibes, and endless fun.
+
+Welcome to CHRIS-2-PHER. Let's play!
